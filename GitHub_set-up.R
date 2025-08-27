@@ -18,3 +18,4 @@ usethis::use_git()
 
 library(faraway)
 
+psid<-psid
